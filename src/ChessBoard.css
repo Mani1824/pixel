@@ -1,1 +1,62 @@
 
+.chess-container {
+  width: min(95%, 560px);
+  margin: 30px auto;
+  text-align: center;
+  color: #f5efe0;
+  font-family: Arial, sans-serif;
+}
+
+.chess-board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  width: 100%;
+  aspect-ratio: 1;
+  border: 5px solid #1a3328;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.square {
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: clamp(25px, 7vw, 48px);
+  cursor: pointer;
+  padding: 0;
+}
+
+.square.light {
+  background: #f0d9b5;
+  color: #222;
+}
+
+.square.dark {
+  background: #77966b;
+  color: #222;
+}
+
+.square.selected {
+  background: #e5c44c;
+}
+
+.square:focus-visible {
+  outline: 3px solid #c8923a;
+  outline-offset: -3px;
+}
+
+.restart-button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #c8923a;
+  color: #101820;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.restart-button:hover {
+  background: #e0ad50;
+}
